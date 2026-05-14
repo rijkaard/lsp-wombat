@@ -1,0 +1,23 @@
+{
+	"name": "lsp-wombat-client",
+	"description": "VSCode LSP Client for Ultima Online's Wombat script",
+	"author": "Riccardo Campari",
+	"license": "MIT",
+	"version": "0.0.1",
+	"publisher": "QCW",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/rijkaard/lsp-wombat"
+	},
+	"engines": {
+		"vscode": "^1.100.0"
+	},
+	"dependencies": {
+		"glob": "^11.0.0",
+		"vscode-languageclient": "^9.0.1"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.100.0",
+		"@vscode/test-electron": "^2.3.9"
+	}
+}
